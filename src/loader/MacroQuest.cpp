@@ -1987,8 +1987,8 @@ int WINAPI CALLBACK WinMain(
 	ccex.dwICC = ICC_STANDARD_CLASSES | ICC_HOTKEY_CLASS;
 	::InitCommonControlsEx(&ccex);
 
-	mq::GetPrivateProfileString("MacroQuest", "MacroQuestWinClassName", "__MacroQuestTray", gszWinClassName, lengthof(gszWinClassName), internal_paths::MQini);
-	mq::GetPrivateProfileString("MacroQuest", "MacroQuestWinName", "MacroQuest", gszWinName, lengthof(gszWinClassName), internal_paths::MQini);
+	mq::GetPrivateProfileString("MacroQuest", "MacroQuestWinClassName", "__MacroQuestTrayTriune", gszWinClassName, lengthof(gszWinClassName), internal_paths::MQini);
+	mq::GetPrivateProfileString("MacroQuest", "MacroQuestWinName", "MacroQuestTriune", gszWinName, lengthof(gszWinClassName), internal_paths::MQini);
 
 	// Make sure a MacroQuest instance isn't already running, if one is running, exit
 	HWND hWndRunning = ::FindWindowA(gszWinClassName, gszWinName);
