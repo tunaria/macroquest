@@ -1,7 +1,7 @@
 [submodule "src/eqlib"]
 	path = src/eqlib
-	url = https://github.com/KalebTheMaker/eqlib.git
-	branch = oct19-spellbookwnd
+	url = https://github.com/tunaria/mq-eqlib.git
+	branch = glyph16-oct19
 [submodule "contrib/vcpkg"]
 	path = contrib/vcpkg
 	url = https://github.com/macroquest/vcpkg.git
@@ -18,7 +18,7 @@
 	branch = master
 [submodule "plugins/MQ2Dan"]
 	path = plugins/MQ2Dan
-	url = https://github.com/dannuic/MQ2Dan.git
+	url = https://github.com/tunaria/MQ2Dan.git
 	branch = master
 [submodule "plugins/MQ2Debuffs"]
 	path = plugins/MQ2Debuffs
@@ -26,7 +26,7 @@
 	branch = master
 [submodule "plugins/MQ2EasyFind"]
 	path = plugins/MQ2EasyFind
-	url = https://github.com/brainiac/MQ2EasyFind.git
+	url = https://github.com/tunaria/MQ2EasyFind.git
 	branch = master
 [submodule "plugins/MQ2EQBC"]
 	path = plugins/MQ2EQBC
@@ -50,7 +50,7 @@
 	branch = master
 [submodule "plugins/MQ2Nav"]
 	path = plugins/MQ2Nav
-	url = https://github.com/KalebTheMaker/MQ2Nav.git
+	url = https://github.com/tunaria/mq-MQ2Nav.git
 	branch = glyph-sor
 [submodule "plugins/MQ2NetBots"]
 	path = plugins/MQ2NetBots
