@@ -1,6 +1,7 @@
 [submodule "src/eqlib"]
 	path = src/eqlib
-    url = https://github.com/macroquest/eqlib.git
+	url = https://github.com/tunaria/mq-eqlib.git
+	branch = emu-rof2
 [submodule "contrib/vcpkg"]
 	path = contrib/vcpkg
 	url = https://github.com/microsoft/vcpkg.git
