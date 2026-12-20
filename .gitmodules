@@ -1,7 +1,7 @@
 [submodule "src/eqlib"]
 	path = src/eqlib
 	url = https://github.com/tunaria/mq-eqlib.git
-	branch = glyph16-oct19
+	branch = build/glyph16-oct19-3.1.1.2
 [submodule "contrib/vcpkg"]
 	path = contrib/vcpkg
 	url = https://github.com/macroquest/vcpkg.git
